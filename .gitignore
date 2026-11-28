@@ -1,0 +1,16 @@
+# Build
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+.idea/
+*.DotSettings.user
+TestResults/
+
+# Дані, які програма створює під час роботи
+repository.json
+repository.json.tmp
+saves/
+cache/
